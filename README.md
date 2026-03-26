@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Anushka Maji
 
-<!--
-**AnushkaMaji/AnushkaMaji** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an MS Computer Engineering student at Arizona State University focused on **SRE, DevOps, Cloud Infrastructure, and Backend Engineering**.
 
-Here are some ideas to get you started:
+## About Me
+- Based in Tempe, AZ
+- Interested in Summer 2026 internships in SRE, DevOps, Cloud, Platform, and Backend roles
+- Building hands-on projects in distributed systems, observability, cloud, and backend infrastructure
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+**Languages:** Python, Java, JavaScript, TypeScript, SQL, Bash, C, C++, Go  
+**Cloud / DevOps:** Docker, Kubernetes, GitHub Actions, CI/CD, Terraform, Helm, AWS  
+**Monitoring / Systems:** Prometheus, Grafana, Linux, Ubuntu, WSL2  
+**Data / Backend:** Kafka, Spark, Flink, PostgreSQL, MongoDB, Neo4j, Redis, gRPC, REST APIs
+
+## Featured Work
+- **Pothole Detection System** — IEEE-published research project focused on smart road damage detection
+- **Blockchain-Based Audit Trail System** — secure logging and integrity verification using cryptographic hashing
+- More cloud, backend, and DevOps projects coming soon
+
+## Research
+- IEEE ICCES 2024 — *Smart Pothole Detection System*
+- IRTM 2024 — *Comprehensive Study on Pothole Detection Techniques*
+
+## Connect With Me
+- LinkedIn: [Add your LinkedIn link here]
+- Email: [Add your email here]
