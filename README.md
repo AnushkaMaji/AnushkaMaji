@@ -23,5 +23,5 @@ I'm an MS Computer Engineering student at Arizona State University focused on **
 - IRTM 2024 — *Comprehensive Study on Pothole Detection Techniques*
 
 ## Connect With Me
-- LinkedIn: [Add your LinkedIn link here]
-- Email: [Add your email here]
+- LinkedIn: www.linkedin.com/in/anushkamaji
+- Email: amaji123@asu.edu / gungunmaji@gmail.com
